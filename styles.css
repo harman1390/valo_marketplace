@@ -244,9 +244,11 @@ body {
 }
 
 .feature-icon {
-    font-size: 2rem;
     margin-bottom: 1rem;
     color: #00d4ff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .feature-card h3 {
