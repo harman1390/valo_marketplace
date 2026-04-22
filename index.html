@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valorant HomeTown - Premium Marketplace</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Header -->
+    <header class="site-header">
+        <div class="header-container">
+            <div class="header-left">
+                <div class="logo" onclick="goToHome()">
+                    <img src="logo.jpg" alt="Valorant HomeTown" class="logo-image">
+                    <span class="logo-text">Valorant HomeTown</span>
+                </div>
+            </div>
+            
+            <nav class="main-nav">
+                <a href="shop.html" class="nav-link">Shop</a>
+                <a href="vp.html" class="nav-link">Valorant Points</a>
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="faq.html" class="nav-link">FAQ</a>
+            </nav>
+            
+            <div class="header-right">
+                <button class="btn-primary" onclick="navigateToShop()">Browse Accounts</button>
+                <button class="btn-secondary" onclick="showSellModal()">Sell Account</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">Find Your Perfect Gaming Account</h1>
+                <p class="hero-subtitle">The most trusted marketplace to buy and sell secure, high-quality Valorant accounts. All transactions protected.</p>
+                <div class="hero-buttons">
+                    <button class="btn-hero-primary" onclick="navigateToShop()">
+                        <span>Browse Accounts</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                        </svg>
+                    </button>
+                    <button class="btn-hero-secondary" onclick="showSellModal()">
+                        <span>Sell Account</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+            
+            <div class="hero-features">
+                <div class="feature-card">
+                    <div class="feature-icon">Shield</div>
+                    <h3>SECURE TRANSACTIONS</h3>
+                    <p>Our free middleman service protects every transaction.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">Lightning</div>
+                    <h3>INSTANT DELIVERY</h3>
+                    <p>Get account details instantly after your purchase is confirmed.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">Check</div>
+                    <h3>VERIFIED SELLERS</h3>
+                    <p>All sellers undergo a rigorous verification process to ensure quality.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Accounts Section -->
+    <section class="featured-section" id="marketplace">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">Featured Accounts</h2>
+                <p class="section-subtitle">Handpicked premium accounts from verified sellers</p>
+            </div>
+            
+            <div class="featured-grid">
+                <div class="featured-card">
+                    <div class="featured-image">
+                        <img src="4_prems_sharma_VHT151.png" alt="Radiant Account">
+                        <div class="featured-badge">POPULAR</div>
+                    </div>
+                    <div class="featured-content">
+                        <h3>Radiant Account</h3>
+                        <div class="featured-details">
+                            <span class="rank-badge radiant">RADIANT</span>
+                            <span class="featured-price">&#8377;33,329</span>
+                        </div>
+                        <ul class="featured-features">
+                            <li>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="color: #00d4ff; margin-right: 0.5rem;">
+                                    <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"/>
+                                </svg>
+                                80+ Premium Skins
+                            </li>
+                            <li>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="color: #00d4ff; margin-right: 0.5rem;">
+                                    <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"/>
+                                </svg>
+                                All Agents Unlocked
+                            </li>
+                            <li>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="color: #00d4ff; margin-right: 0.5rem;">
+                                    <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"/>
+                                </svg>
+                                Instant Delivery
+                            </li>
+                        </ul>
+                        <button class="btn-featured" onclick="navigateToShop()">View Details</button>
+                    </div>
+                </div>
+                
+                <div class="featured-card">
+                    <div class="featured-image">
+                        <img src="9_prems_sharma.png" alt="Immortal Account">
+                        <div class="featured-badge">BEST VALUE</div>
+                    </div>
+                    <div class="featured-content">
+                        <h3>Immortal Account</h3>
+                        <div class="featured-details">
+                            <span class="rank-badge immortal">IMMORTAL</span>
+                            <span class="featured-price">&#8377;16,662</span>
+                        </div>
+                        <ul class="featured-features">
+                            <li>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="color: #00d4ff; margin-right: 0.5rem;">
+                                    <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"/>
+                                </svg>
+                                60+ Premium Skins
+                            </li>
+                            <li>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="color: #00d4ff; margin-right: 0.5rem;">
+                                    <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"/>
+                                </svg>
+                                All Agents Unlocked
+                            </li>
+                            <li>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="color: #00d4ff; margin-right: 0.5rem;">
+                                    <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"/>
+                                </svg>
+                                24/7 Support
+                            </li>
+                        </ul>
+                        <button class="btn-featured" onclick="navigateToShop()">View Details</button>
+                    </div>
+                </div>
+                
+                <div class="featured-card">
+                    <div class="featured-image">
+                        <img src="102_prems_new_acc_VHT20.png" alt="Diamond Account">
+                        <div class="featured-badge">NEW</div>
+                    </div>
+                    <div class="featured-content">
+                        <h3>Diamond Account</h3>
+                        <div class="featured-details">
+                            <span class="rank-badge diamond">DIAMOND</span>
+                            <span class="featured-price">&#8377;8,329</span>
+                        </div>
+                        <ul class="featured-features">
+                            <li>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="color: #00d4ff; margin-right: 0.5rem;">
+                                    <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"/>
+                                </svg>
+                                40+ Premium Skins
+                            </li>
+                            <li>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="color: #00d4ff; margin-right: 0.5rem;">
+                                    <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"/>
+                                </svg>
+                                All Agents Unlocked
+                            </li>
+                            <li>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="color: #00d4ff; margin-right: 0.5rem;">
+                                    <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"/>
+                                </svg>
+                                Instant Delivery
+                            </li>
+                        </ul>
+                        <button class="btn-featured" onclick="navigateToShop()">View Details</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section" id="services">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">Our Services</h2>
+                <p class="section-subtitle">Comprehensive services for all your Valorant needs</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">Account</div>
+                    <h3>Account Trading</h3>
+                    <p>Buy and sell Valorant accounts with confidence. All accounts are verified and secure.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">VP</div>
+                    <h3>Valorant Points</h3>
+                    <p>Get instant VP delivery for your account. Safe and secure transactions.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">Boost</div>
+                    <h3>Rank Boosting</h3>
+                    <p>Professional rank boosting services from verified players.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">Support</div>
+                    <h3>24/7 Support</h3>
+                    <p>Round-the-clock customer support for all your needs.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews-section" id="reviews">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">Customer Reviews</h2>
+                <div class="reviews-stats">
+                    <div class="stat-item">
+                        <span class="stat-number" id="totalReviews">0</span>
+                        <span class="stat-label">Total Reviews</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" id="avgRating">0.0</span>
+                        <span class="stat-label">Average Rating</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="reviews-container" id="reviewsContainer">
+                <div class="no-reviews" id="noReviews">
+                    <p>No reviews yet. Be the first to share your experience!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="shop.html">Shop</a></li>
+                    <li><a href="vp.html">Valorant Points</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Policies</h3>
+                <ul>
+                    <li><a href="#privacy">Privacy Policy</a></li>
+                    <li><a href="#terms">Terms of Service</a></li>
+                    <li><a href="#refund">Refund Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <ul>
+                    <li>WhatsApp: +1234567890</li>
+                    <li>Discord: ValorantHomeTown#1234</li>
+                    <li>Email: support@valoranthometown.com</li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <div class="footer-logo">
+                    <img src="logo.jpg" alt="Valorant HomeTown">
+                    <p> 2025 Valorant HomeTown. All Rights Reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

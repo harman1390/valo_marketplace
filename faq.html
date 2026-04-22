@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valorant HomeTown - FAQ</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Header -->
+    <header class="site-header">
+        <div class="header-container">
+            <div class="header-left">
+                <div class="logo" onclick="goToHome()">
+                    <img src="logo.jpg" alt="Valorant HomeTown" class="logo-image">
+                    <span class="logo-text">Valorant HomeTown</span>
+                </div>
+            </div>
+            
+            <nav class="main-nav">
+                <a href="shop.html" class="nav-link">Shop</a>
+                <a href="vp.html" class="nav-link">Valorant Points</a>
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="faq.html" class="nav-link">FAQ</a>
+            </nav>
+            
+            <div class="header-right">
+                <button class="btn-primary" onclick="navigateToShop()">Browse Accounts</button>
+                <button class="btn-secondary" onclick="showSellModal()">Sell Account</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="shop-container">
+        <div class="shop-header">
+            <h1 class="shop-title">Looking for help?</h1>
+            <p class="shop-subtitle">Everything you need to know about Valorant HomeTown, about how we work, what are the protocols?, how can you become a seller? No worries, just read the FAQs below.</p>
+        </div>
+
+        <!-- Quick Information Section -->
+        <section class="featured-section">
+            <div class="section-container">
+                <h2 class="section-title">Quick Information</h2>
+                
+                <div class="quick-info-grid">
+                    <div class="info-card">
+                        <h3>What is Valorant HomeTown?</h3>
+                        <p>A community that helps fellow Valorant players get their dream skins and accounts.</p>
+                    </div>
+                    
+                    <div class="info-card">
+                        <h3>What about Safety?</h3>
+                        <p>Our priority is our customer's safety and trust, that's why we have strict protocols.</p>
+                    </div>
+                    
+                    <div class="info-card">
+                        <h3>Account Variety</h3>
+                        <p>From stacked Radiant accounts to fresh smurfs, find the perfect fit for your playstyle.</p>
+                    </div>
+                    
+                    <div class="info-card">
+                        <h3>Easy Selling</h3>
+                        <p>Our streamlined process makes it simple and secure to list and sell your account.</p>
+                    </div>
+                    
+                    <div class="info-card">
+                        <h3>Active Community</h3>
+                        <p>Join thousands of active traders in our Discord and WhatsApp groups to find the best deals.</p>
+                    </div>
+                    
+                    <div class="info-card">
+                        <h3>Become a Seller</h3>
+                        <p>Apply to become a verified seller and reach a large audience of potential buyers.</p>
+                    </div>
+                    
+                    <div class="info-card">
+                        <h3>What do I need?</h3>
+                        <p>To become a seller, you just need a valid ID and proof of account ownership.</p>
+                    </div>
+                    
+                    <div class="info-card">
+                        <h3>Can I get VP in IND?</h3>
+                        <p>Sorry, our VP top-up service is only limited to PHP region.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Tabs Section -->
+        <section class="featured-section">
+            <div class="section-container">
+                <h2 class="section-title">General FAQs</h2>
+                <p class="section-subtitle">Everything you need to know about Valorant HomeTown. Can't find an answer? Chat to our team</p>
+                
+                <!-- FAQ Tabs -->
+                <div class="faq-tabs">
+                    <div class="tab-buttons">
+                        <button class="tab-btn active" onclick="switchTab('buying')">Buying</button>
+                        <button class="tab-btn" onclick="switchTab('selling')">Selling</button>
+                        <button class="tab-btn" onclick="switchTab('safety')">Safety</button>
+                        <button class="tab-btn" onclick="switchTab('general')">General</button>
+                    </div>
+                    
+                    <!-- Buying Tab Content -->
+                    <div class="tab-content active" id="buying-tab">
+                        <div class="faq-list">
+                            <div class="faq-item clickable" onclick="toggleFAQ(this)">
+                                <div class="faq-question">
+                                    <h3>Is Buying Accounts Safe?</h3>
+                                    <svg class="faq-arrow" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/>
+                                    </svg>
+                                </div>
+                                <div class="faq-answer">
+                                    <p>Yes, buying accounts through Valorant HomeTown is safe. We implement strict verification processes and provide secure middleman services to protect both buyers and sellers.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="faq-item clickable" onclick="toggleFAQ(this)">
+                                <div class="faq-question">
+                                    <h3>Can I play in India with a Filipino Account?</h3>
+                                    <svg class="faq-arrow" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/>
+                                    </svg>
+                                </div>
+                                <div class="faq-answer">
+                                    <p>Yes, you can play in India with a Filipino account. However, you may experience higher ping due to server locations.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="faq-item clickable" onclick="toggleFAQ(this)">
+                                <div class="faq-question">
+                                    <h3>Can I get Filipino VP in my Indian Account?</h3>
+                                    <svg class="faq-arrow" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/>
+                                    </svg>
+                                </div>
+                                <div class="faq-answer">
+                                    <p>No, VP top-up services are region-specific. Filipino VP can only be applied to Filipino accounts.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="faq-item clickable" onclick="toggleFAQ(this)">
+                                <div class="faq-question">
+                                    <h3>Can I return an Account which I bought?</h3>
+                                    <svg class="faq-arrow" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/>
+                                    </svg>
+                                </div>
+                                <div class="faq-answer">
+                                    <p>Accounts can be returned within 24 hours of purchase if there are any issues. Please contact our support team immediately.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="faq-item clickable" onclick="toggleFAQ(this)">
+                                <div class="faq-question">
+                                    <h3>How does EMI Work?</h3>
+                                    <svg class="faq-arrow" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/>
+                                    </svg>
+                                </div>
+                                <div class="faq-answer">
+                                    <p>We offer EMI options for high-value accounts. Contact our team to discuss payment plans and eligibility criteria.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Selling Tab Content -->
+                    <div class="tab-content" id="selling-tab">
+                        <div class="faq-list">
+                            <div class="faq-item clickable" onclick="toggleFAQ(this)">
+                                <div class="faq-question">
+                                    <h3>How can I sell my Account?</h3>
+                                    <svg class="faq-arrow" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/>
+                                    </svg>
+                                </div>
+                                <div class="faq-answer">
+                                    <p>You can sell your account by contacting our team through WhatsApp or Discord. We'll guide you through the verification process and help you list your account.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="faq-item clickable" onclick="toggleFAQ(this)">
+                                <div class="faq-question">
+                                    <h3>Can I Resale/Trade my Account?</h3>
+                                    <svg class="faq-arrow" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/>
+                                    </svg>
+                                </div>
+                                <div class="faq-answer">
+                                    <p>Yes, you can resell or trade your account. However, we recommend contacting us first to ensure a smooth and secure transaction.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="faq-item clickable" onclick="toggleFAQ(this)">
+                                <div class="faq-question">
+                                    <h3>What do I need to become a seller?</h3>
+                                    <svg class="faq-arrow" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/>
+                                    </svg>
+                                </div>
+                                <div class="faq-answer">
+                                    <p>To become a seller, you just need a valid ID and proof of account ownership. We'll verify your information and help you get started.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="faq-item clickable" onclick="toggleFAQ(this)">
+                                <div class="faq-question">
+                                    <h3>How long does the selling process take?</h3>
+                                    <svg class="faq-arrow" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/>
+                                    </svg>
+                                </div>
+                                <div class="faq-answer">
+                                    <p>The selling process typically takes 1-3 days from verification to final sale, depending on account value and market demand.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Safety Tab Content -->
+                    <div class="tab-content" id="safety-tab">
+                        <div class="faq-list">
+                            <div class="faq-item clickable" onclick="toggleFAQ(this)">
+                                <div class="faq-question">
+                                    <h3>What is Recovery/Revoke?</h3>
+                                    <svg class="faq-arrow" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/>
+                                    </svg>
+                                </div>
+                                <div class="faq-answer">
+                                    <p>Recovery/Revoke is the process of account recovery where the original owner can regain access to their account. We ensure proper transfer to prevent this.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="faq-item clickable" onclick="toggleFAQ(this)">
+                                <div class="faq-question">
+                                    <h3>What is Account Lock?</h3>
+                                    <svg class="faq-arrow" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/>
+                                    </svg>
+                                </div>
+                                <div class="faq-answer">
+                                    <p>Account Lock is a security feature that prevents unauthorized access. We ensure all accounts are properly transferred to avoid lock issues.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="faq-item clickable" onclick="toggleFAQ(this)">
+                                <div class="faq-question">
+                                    <h3>How does Refund/Replacement work?</h3>
+                                    <svg class="faq-arrow" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/>
+                                    </svg>
+                                </div>
+                                <div class="faq-answer">
+                                    <p>We offer refunds and replacements within 24 hours if there are any issues with the account delivery or if the account doesn't match the description.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="faq-item clickable" onclick="toggleFAQ(this)">
+                                <div class="faq-question">
+                                    <h3>What security measures do you have?</h3>
+                                    <svg class="faq-arrow" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/>
+                                    </svg>
+                                </div>
+                                <div class="faq-answer">
+                                    <p>We use secure middleman services, verify all accounts, implement strict protocols, and provide 24/7 support to ensure safe transactions.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- General Tab Content -->
+                    <div class="tab-content" id="general-tab">
+                        <div class="faq-list">
+                            <div class="faq-item clickable" onclick="toggleFAQ(this)">
+                                <div class="faq-question">
+                                    <h3>What payment methods do you accept?</h3>
+                                    <svg class="faq-arrow" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/>
+                                    </svg>
+                                </div>
+                                <div class="faq-answer">
+                                    <p>We accept various payment methods including bank transfers, UPI, PayPal, and major credit/debit cards. Contact us for specific payment options.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="faq-item clickable" onclick="toggleFAQ(this)">
+                                <div class="faq-question">
+                                    <h3>How can I contact support?</h3>
+                                    <svg class="faq-arrow" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/>
+                                    </svg>
+                                </div>
+                                <div class="faq-answer">
+                                    <p>You can contact our support team via WhatsApp (+1234567890), Discord (ValorantHomeTown#1234), or email (support@valoranthometown.com).</p>
+                                </div>
+                            </div>
+                            
+                            <div class="faq-item clickable" onclick="toggleFAQ(this)">
+                                <div class="faq-question">
+                                    <h3>Do you offer account warranties?</h3>
+                                    <svg class="faq-arrow" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/>
+                                    </svg>
+                                </div>
+                                <div class="faq-answer">
+                                    <p>Yes, we offer warranties on all accounts. The warranty period varies depending on the account type and value. Contact us for specific warranty details.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="faq-item clickable" onclick="toggleFAQ(this)">
+                                <div class="faq-question">
+                                    <h3>Can I get VP in IND?</h3>
+                                    <svg class="faq-arrow" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/>
+                                    </svg>
+                                </div>
+                                <div class="faq-answer">
+                                    <p>Sorry, our VP top-up service is only limited to PHP region. We're working on expanding to other regions soon.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="trust-badge">
+                    <p>The most trusted marketplace for secure Valorant accounts. All transactions are protected by our free middleman service.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quick Links Section -->
+        <section class="featured-section">
+            <div class="section-container">
+                <h2 class="section-title">Quick Links</h2>
+                
+                <div class="quick-links-grid">
+                    <a href="shop.html" class="quick-link-card">
+                        <div class="quick-link-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M21 5c-1.11-.35-2.33-.5-3.5-.5-1.95 0-4.05.4-5.5 1.5-1.45-1.1-3.55-1.5-5.5-1.5S2.45 4.9 1 6v14.65c0 .25.25.5.5.5.1 0 .15-.05.25-.05C3.1 20.45 5.05 20 6.5 20c1.95 0 4.05.4 5.5 1.5 1.35-.85 3.8-1.5 5.5-1.5 1.65 0 3.35.3 4.75 1.05.1.05.15.05.25.05.25 0 .5-.25.5-.5V6c-.6-.45-1.25-.75-2-1zm0 13.5c-1.1-.35-2.3-.5-3.5-.5-1.7 0-4.15.65-5.5 1.5V8c1.35-.85 3.8-1.5 5.5-1.5 1.2 0 2.4.15 3.5.5v11.5z"/>
+                            </svg>
+                        </div>
+                        <h3>Search Accounts</h3>
+                        <p>Browse our collection of premium Valorant accounts</p>
+                    </a>
+                    
+                    <a href="#" class="quick-link-card" onclick="showSellModal(); return false;">
+                        <div class="quick-link-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                            </svg>
+                        </div>
+                        <h3>Sell an Account</h3>
+                        <p>List your account for sale with our secure platform</p>
+                    </a>
+                    
+                    <a href="#" class="quick-link-card" onclick="contactSupport(); return false;">
+                        <div class="quick-link-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M20 2H4c-1.1 0-1.99.9-1.99 2L2 22l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-2 12H6v-2h12v2zm0-3H6V9h12v2zm0-3H6V6h12v2z"/>
+                            </svg>
+                        </div>
+                        <h3>Get In Touch</h3>
+                        <p>Contact our support team for assistance</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="shop.html">Shop</a></li>
+                    <li><a href="vp.html">Valorant Points</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Policies</h3>
+                <ul>
+                    <li><a href="#privacy">Privacy Policy</a></li>
+                    <li><a href="#terms">Terms of Service</a></li>
+                    <li><a href="#refund">Refund Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <ul>
+                    <li>WhatsApp: +1234567890</li>
+                    <li>Discord: ValorantHomeTown#1234</li>
+                    <li>Email: support@valoranthometown.com</li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <div class="footer-logo">
+                    <img src="logo.jpg" alt="Valorant HomeTown">
+                    <p>© 2025 Valorant HomeTown. All Rights Reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Navigation functions
+        function goToHome() {
+            window.location.href = 'index.html';
+        }
+
+        function goToAccounts() {
+            window.location.href = 'shop.html';
+        }
+
+        function goToVP() {
+            window.location.href = 'vp.html';
+        }
+
+        function goToServices() {
+            window.location.href = 'services.html';
+        }
+
+        function navigateToShop() {
+            window.location.href = 'shop.html';
+        }
+
+        function showSellModal() {
+            alert('Sell account feature coming soon! Please contact our support team for assistance.');
+        }
+
+        function contactSupport() {
+            alert('Please contact our support team via WhatsApp: +1234567890 or Discord: ValorantHomeTown#1234');
+        }
+
+        // Tab switching functionality
+        function switchTab(tabName) {
+            // Remove active class from all tabs and buttons
+            document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
+            document.querySelectorAll('.tab-content').forEach(content => content.classList.remove('active'));
+            
+            // Add active class to selected tab and button
+            event.target.classList.add('active');
+            document.getElementById(tabName + '-tab').classList.add('active');
+            
+            // Add animation to the new content
+            const newContent = document.getElementById(tabName + '-tab');
+            newContent.style.animation = 'fadeInUp 0.5s ease-out forwards';
+        }
+
+        // FAQ toggle functionality
+        function toggleFAQ(element) {
+            const answer = element.querySelector('.faq-answer');
+            const arrow = element.querySelector('.faq-arrow');
+            const isActive = element.classList.contains('active');
+            
+            if (isActive) {
+                // Close this FAQ
+                element.classList.remove('active');
+                answer.style.maxHeight = '0';
+                arrow.style.transform = 'rotate(0deg)';
+            } else {
+                // Close all other FAQs in the same tab
+                const activeTab = document.querySelector('.tab-content.active');
+                activeTab.querySelectorAll('.faq-item.active').forEach(item => {
+                    item.classList.remove('active');
+                    item.querySelector('.faq-answer').style.maxHeight = '0';
+                    item.querySelector('.faq-arrow').style.transform = 'rotate(0deg)';
+                });
+                
+                // Open this FAQ
+                element.classList.add('active');
+                answer.style.maxHeight = answer.scrollHeight + 'px';
+                arrow.style.transform = 'rotate(180deg)';
+            }
+        }
+
+        // Add smooth scrolling and animations
+        document.addEventListener('DOMContentLoaded', function() {
+            // Add animations to info cards
+            const infoCards = document.querySelectorAll('.info-card');
+            
+            const infoObserver = new IntersectionObserver((entries) => {
+                entries.forEach((entry, index) => {
+                    if (entry.isIntersecting) {
+                        setTimeout(() => {
+                            entry.target.style.animation = 'fadeInUp 0.6s ease-out forwards';
+                        }, index * 150);
+                    }
+                });
+            }, { threshold: 0.1 });
+            
+            infoCards.forEach(card => {
+                card.style.opacity = '0';
+                infoObserver.observe(card);
+            });
+            
+            // Add animations to quick link cards
+            const quickLinkCards = document.querySelectorAll('.quick-link-card');
+            
+            const quickLinkObserver = new IntersectionObserver((entries) => {
+                entries.forEach((entry, index) => {
+                    if (entry.isIntersecting) {
+                        setTimeout(() => {
+                            entry.target.style.animation = 'fadeInUp 0.6s ease-out forwards';
+                        }, index * 150);
+                    }
+                });
+            }, { threshold: 0.1 });
+            
+            quickLinkCards.forEach(card => {
+                card.style.opacity = '0';
+                quickLinkObserver.observe(card);
+            });
+            
+            // Initialize FAQ answers as collapsed
+            document.querySelectorAll('.faq-answer').forEach(answer => {
+                answer.style.maxHeight = '0';
+                answer.style.overflow = 'hidden';
+                answer.style.transition = 'max-height 0.3s ease-out';
+            });
+            
+            // Initialize FAQ arrows
+            document.querySelectorAll('.faq-arrow').forEach(arrow => {
+                arrow.style.transition = 'transform 0.3s ease-out';
+            });
+            
+            // Add hover effects to tab buttons
+            document.querySelectorAll('.tab-btn').forEach(btn => {
+                btn.addEventListener('mouseenter', function() {
+                    if (!this.classList.contains('active')) {
+                        this.style.transform = 'translateY(-2px)';
+                    }
+                });
+                
+                btn.addEventListener('mouseleave', function() {
+                    if (!this.classList.contains('active')) {
+                        this.style.transform = 'translateY(0)';
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>

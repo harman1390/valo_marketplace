@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valorant HomeTown - Services</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Header -->
+    <header class="site-header">
+        <div class="header-container">
+            <div class="header-left">
+                <div class="logo" onclick="goToHome()">
+                    <img src="logo.jpg" alt="Valorant HomeTown" class="logo-image">
+                    <span class="logo-text">Valorant HomeTown</span>
+                </div>
+            </div>
+            
+            <nav class="main-nav">
+                <a href="shop.html" class="nav-link">Shop</a>
+                <a href="vp.html" class="nav-link">Valorant Points</a>
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="faq.html" class="nav-link">FAQ</a>
+            </nav>
+            
+            <div class="header-right">
+                <button class="btn-primary" onclick="navigateToShop()">Browse Accounts</button>
+                <button class="btn-secondary" onclick="showSellModal()">Sell Account</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="shop-container">
+        <div class="shop-header">
+            <h1 class="shop-title">Our Services</h1>
+            <p class="shop-subtitle">Comprehensive services for all your Valorant needs</p>
+        </div>
+
+        <!-- Services Section -->
+        <section class="services-list">
+            <!-- VP Service -->
+            <div class="service-item">
+                <div class="service-header">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="currentColor" style="color: #00d4ff;">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/>
+                        </svg>
+                    </div>
+                    <div class="service-title">
+                        <h2>VP Service (INDIA REGION ACCOUNTS ONLY)</h2>
+                        <p class="service-subtitle">Discounted Valorant Points for Indian region accounts</p>
+                    </div>
+                </div>
+                <div class="service-content">
+                    <p>We offer discounted VP exclusive to only India region accounts and recharge would not be applicable to any other regions account. Only in-game name and # is required to recharge VP.</p>
+                    
+                    <div class="service-features">
+                        <div class="feature-item">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" style="color: #00d4ff;">
+                                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"/>
+                            </svg>
+                            <span>Instant VP delivery</span>
+                        </div>
+                        <div class="feature-item">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" style="color: #00d4ff;">
+                                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"/>
+                            </svg>
+                            <span>Only INR region accounts</span>
+                        </div>
+                        <div class="feature-item">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" style="color: #00d4ff;">
+                                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"/>
+                            </svg>
+                            <span>Safe and secure transactions</span>
+                        </div>
+                    </div>
+                    
+                    <button class="btn-primary" onclick="goToVP()">Get VP Now</button>
+                </div>
+            </div>
+
+            <!-- Midman Services -->
+            <div class="service-item">
+                <div class="service-header">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="currentColor" style="color: #00d4ff;">
+                            <path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/>
+                        </svg>
+                    </div>
+                    <div class="service-title">
+                        <h2>Midman Services</h2>
+                        <p class="service-subtitle">Secure transaction mediation between buyers and sellers</p>
+                    </div>
+                </div>
+                <div class="service-content">
+                    <p>Midman is a person who helps in executing the deal between two parties. He has the responsibility of checking the accounts history and taking proper documents from both sides according to the deal. Dealing without us being the midman is highly prohibited and can lead to ones presence getting banned.</p>
+                    <p>The fees are supposed to be split between both the parties in each deal and if not possible one party can shoulder the fees for another.</p>
+                    
+                    <div class="service-features">
+                        <div class="feature-item">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" style="color: #00d4ff;">
+                                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"/>
+                            </svg>
+                            <span>Account verification</span>
+                        </div>
+                        <div class="feature-item">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" style="color: #00d4ff;">
+                                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"/>
+                            </svg>
+                            <span>Secure document handling</span>
+                        </div>
+                        <div class="feature-item">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" style="color: #00d4ff;">
+                                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"/>
+                            </svg>
+                            <span>Transaction protection</span>
+                        </div>
+                    </div>
+                    
+                    <button class="btn-primary" onclick="requestMidman()">Request Midman</button>
+                </div>
+            </div>
+
+            <!-- Editing Services -->
+            <div class="service-item">
+                <div class="service-header">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="currentColor" style="color: #00d4ff;">
+                            <path d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25zM20.71 7.04c.39-.39.39-1.02 0-1.41l-2.34-2.34c-.39-.39-1.02-.39-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83z"/>
+                        </svg>
+                    </div>
+                    <div class="service-title">
+                        <h2>Account Editing Services</h2>
+                        <p class="service-subtitle">Customize your account inventory and appearance</p>
+                    </div>
+                </div>
+                <div class="service-content">
+                    <p>To display your account get your account inventory edited right away! The most trusted marketplace for secure Valorant accounts. All transactions are protected by our free middleman service.</p>
+                    
+                    <div class="service-features">
+                        <div class="feature-item">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" style="color: #00d4ff;">
+                                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"/>
+                            </svg>
+                            <span>Inventory customization</span>
+                        </div>
+                        <div class="feature-item">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" style="color: #00d4ff;">
+                                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"/>
+                            </svg>
+                            <span>Skin collection editing</span>
+                        </div>
+                        <div class="feature-item">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" style="color: #00d4ff;">
+                                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"/>
+                            </svg>
+                            <span>Profile customization</span>
+                        </div>
+                    </div>
+                    
+                    <button class="btn-primary" onclick="requestEditing()">Get Editing Service</button>
+                </div>
+            </div>
+
+            <!-- Rank Boosting -->
+            <div class="service-item">
+                <div class="service-header">
+                    <div class="service-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="currentColor" style="color: #00d4ff;">
+                            <path d="M13 7h-2v4H7v2h4v4h2v-4h4v-2h-4V7zm-1-5C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z"/>
+                        </svg>
+                    </div>
+                    <div class="service-title">
+                        <h2>Rank Boosting</h2>
+                        <p class="service-subtitle">Professional rank boosting by verified players</p>
+                    </div>
+                </div>
+                <div class="service-content">
+                    <p>Get your desired rank with our professional rank boosting service. Our verified players will help you climb the competitive ladder safely and efficiently.</p>
+                    
+                    <div class="service-features">
+                        <div class="feature-item">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" style="color: #00d4ff;">
+                                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"/>
+                            </svg>
+                            <span>Professional boosters</span>
+                        </div>
+                        <div class="feature-item">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" style="color: #00d4ff;">
+                                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"/>
+                            </svg>
+                            <span>VPN protection</span>
+                        </div>
+                        <div class="feature-item">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" style="color: #00d4ff;">
+                                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"/>
+                            </svg>
+                            <span>Fast completion</span>
+                        </div>
+                    </div>
+                    
+                    <button class="btn-primary" onclick="requestBoosting()">Start Boosting</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quick Links Section -->
+        <section class="quick-links-section">
+            <div class="section-header">
+                <h2 class="section-title">Quick Links</h2>
+            </div>
+            <div class="quick-links-grid">
+                <a href="shop.html" class="quick-link-card">
+                    <div class="quick-link-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M19 3h-4.18C14.4 1.84 13.3 1 12 1c-1.3 0-2.4.84-2.82 2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 0c.55 0 1 .45 1 1s-.45 1-1 1-1-.45-1-1 .45-1 1-1zm2 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z"/>
+                        </svg>
+                    </div>
+                    <h3>Browse Accounts</h3>
+                    <p>Find your perfect account</p>
+                </a>
+                
+                <a href="accounts.html" class="quick-link-card">
+                    <div class="quick-link-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                        </svg>
+                    </div>
+                    <h3>Sell Account</h3>
+                    <p>List your account for sale</p>
+                </a>
+                
+                <a href="#contact" class="quick-link-card">
+                    <div class="quick-link-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+                        </svg>
+                    </div>
+                    <h3>Get In Touch</h3>
+                    <p>Contact our support team</p>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="shop.html">Shop</a></li>
+                    <li><a href="vp.html">Valorant Points</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Policies</h3>
+                <ul>
+                    <li><a href="#privacy">Privacy Policy</a></li>
+                    <li><a href="#terms">Terms of Service</a></li>
+                    <li><a href="#refund">Refund Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <ul>
+                    <li>WhatsApp: +1234567890</li>
+                    <li>Discord: ValorantHomeTown#1234</li>
+                    <li>Email: support@valoranthometown.com</li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <div class="footer-logo">
+                    <img src="logo.jpg" alt="Valorant HomeTown">
+                    <p>© 2025 Valorant HomeTown. All Rights Reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Navigation functions
+        function goToHome() {
+            window.location.href = 'index.html';
+        }
+
+        function goToAccounts() {
+            window.location.href = 'accounts.html';
+        }
+
+        function goToVP() {
+            window.location.href = 'vp.html';
+        }
+
+        function goToServices() {
+            window.location.href = 'services.html';
+        }
+
+        function goBack() {
+            window.history.back();
+        }
+
+        // Service request functions
+        function requestMidman() {
+            alert('Midman service request feature coming soon! Please contact our support team for immediate assistance.');
+        }
+
+        function requestEditing() {
+            alert('Account editing service request feature coming soon! Please contact our support team for immediate assistance.');
+        }
+
+        function requestBoosting() {
+            alert('Rank boosting service request feature coming soon! Please contact our support team for immediate assistance.');
+        }
+    </script>
+</body>
+</html>

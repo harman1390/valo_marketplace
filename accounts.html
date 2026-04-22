@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valorant HomeTown - Accounts</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Header -->
+    <header class="site-header">
+        <div class="header-container">
+            <div class="header-left">
+                <div class="logo" onclick="goToHome()">
+                    <img src="logo.jpg" alt="Valorant HomeTown" class="logo-image">
+                    <span class="logo-text">Valorant HomeTown</span>
+                </div>
+            </div>
+            
+            <nav class="main-nav">
+                <a href="shop.html" class="nav-link">Shop</a>
+                <a href="accounts.html" class="nav-link">Accounts</a>
+                <a href="vp.html" class="nav-link">Valorant Points</a>
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="#reviews" class="nav-link">Reviews</a>
+            </nav>
+            
+            <div class="header-right">
+                <button class="btn-primary" onclick="navigateToShop()">Browse Accounts</button>
+                <button class="btn-secondary" onclick="showSellModal()">Sell Account</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="shop-container">
+        <div class="shop-header">
+            <h1 class="shop-title">Premium Valorant Accounts</h1>
+            <p class="shop-subtitle">Hand-picked accounts with exclusive skins and competitive ranks</p>
+        </div>
+
+        <div class="accounts-grid">
+            <div class="account-card">
+                <div class="account-image">
+                    <img src="4_prems_sharma_VHT151.png" alt="Radiant Account">
+                    <div class="rank-badge radiant">RADIANT</div>
+                </div>
+                <div class="account-content">
+                    <div class="account-header">
+                        <h3 class="account-title">Radiant Account</h3>
+                        <div class="account-price">₹7,499</div>
+                    </div>
+                    <div class="account-features">
+                        <div class="feature"> Radiant Rank Current Season</div>
+                        <div class="feature"> 500+ VP Balance</div>
+                        <div class="feature"> All Agents Unlocked</div>
+                        <div class="feature"> Premium Skin Collection</div>
+                        <div class="feature"> Exclusive Titles & Player Cards</div>
+                        <div class="feature"> 24/7 Customer Support</div>
+                    </div>
+                    <button class="buy-btn" onclick="openPurchaseModal('account', 'Radiant', 89.99, event, '4_prems_sharma_VHT151.png')">
+                        Buy Now
+                    </button>
+                </div>
+            </div>
+            
+            <div class="account-card">
+                <div class="account-image">
+                    <img src="9_prems_sharma.png" alt="Immortal Account">
+                    <div class="rank-badge immortal">IMMORTAL</div>
+                </div>
+                <div class="account-content">
+                    <div class="account-header">
+                        <h3 class="account-title">Immortal Account</h3>
+                        <div class="account-price">₹4,149</div>
+                    </div>
+                    <div class="account-features">
+                        <div class="feature"> Immortal Rank Current Season</div>
+                        <div class="feature"> 300+ VP Balance</div>
+                        <div class="feature"> All Agents Unlocked</div>
+                        <div class="feature"> Exclusive Skins Bundle</div>
+                        <div class="feature"> Rare Player Cards</div>
+                        <div class="feature"> Instant Delivery</div>
+                    </div>
+                    <button class="buy-btn" onclick="openPurchaseModal('account', 'Immortal', 49.99, event, '9_prems_sharma.png')">
+                        Buy Now
+                    </button>
+                </div>
+            </div>
+            
+            <div class="account-card">
+                <div class="account-image">
+                    <img src="33_prems_riot_gun_buddy_VHT18.png" alt="Diamond Account">
+                    <div class="rank-badge diamond">DIAMOND</div>
+                </div>
+                <div class="account-content">
+                    <div class="account-header">
+                        <h3 class="account-title">Diamond Account</h3>
+                        <div class="account-price">₹2,499</div>
+                    </div>
+                    <div class="account-features">
+                        <div class="feature"> Diamond Rank Current Season</div>
+                        <div class="feature"> 200+ VP Balance</div>
+                        <div class="feature"> Most Agents Unlocked</div>
+                        <div class="feature"> Good Skins Collection</div>
+                        <div class="feature"> Competitive Ready</div>
+                        <div class="feature"> Email Access Included</div>
+                    </div>
+                    <button class="buy-btn" onclick="openPurchaseModal('account', 'Diamond', 29.99, event, '33_prems_riot_gun_buddy_VHT18.png')">
+                        Buy Now
+                    </button>
+                </div>
+            </div>
+            
+            <div class="account-card">
+                <div class="account-image">
+                    <img src="102_prems_new_acc_VHT20.png" alt="Platinum Account">
+                    <div class="rank-badge platinum">PLATINUM</div>
+                </div>
+                <div class="account-content">
+                    <div class="account-header">
+                        <h3 class="account-title">Platinum Account</h3>
+                        <div class="account-price">₹1,649</div>
+                    </div>
+                    <div class="account-features">
+                        <div class="feature"> Platinum Rank Current Season</div>
+                        <div class="feature"> 150+ VP Balance</div>
+                        <div class="feature"> 15+ Agents Unlocked</div>
+                        <div class="feature"> Decent Skin Collection</div>
+                        <div class="feature"> Ready for Ranked</div>
+                        <div class="feature"> Full Account Access</div>
+                    </div>
+                    <button class="buy-btn" onclick="openPurchaseModal('account', 'Platinum', 19.99, event, '102_prems_new_acc_VHT20.png')">
+                        Buy Now
+                    </button>
+                </div>
+            </div>
+            
+            <div class="account-card">
+                <div class="account-image">
+                    <img src="62_prems_new_skins.png" alt="Gold Account">
+                    <div class="rank-badge gold">GOLD</div>
+                </div>
+                <div class="account-content">
+                    <div class="account-header">
+                        <h3 class="account-title">Gold Account</h3>
+                        <div class="account-price">₹1,249</div>
+                    </div>
+                    <div class="account-features">
+                        <div class="feature"> Gold Rank Current Season</div>
+                        <div class="feature"> 100+ VP Balance</div>
+                        <div class="feature"> 10+ Agents Unlocked</div>
+                        <div class="feature"> Basic Skins Collection</div>
+                        <div class="feature"> Perfect for Beginners</div>
+                        <div class="feature"> Cheap & Reliable</div>
+                    </div>
+                    <button class="buy-btn" onclick="openPurchaseModal('account', 'Gold', 14.99, event, '62_prems_new_skins.png')">
+                        Buy Now
+                    </button>
+                </div>
+            </div>
+            
+            <div class="account-card">
+                <div class="account-image">
+                    <img src="27_prems_lockin_new.png" alt="Silver Account">
+                    <div class="rank-badge silver">SILVER</div>
+                </div>
+                <div class="account-content">
+                    <div class="account-header">
+                        <h3 class="account-title">Silver Account</h3>
+                        <div class="account-price">₹829</div>
+                    </div>
+                    <div class="account-features">
+                        <div class="feature"> Silver Rank Current Season</div>
+                        <div class="feature"> 50+ VP Balance</div>
+                        <div class="feature"> 5+ Agents Unlocked</div>
+                        <div class="feature"> Starter Skins</div>
+                        <div class="feature"> Budget Friendly</div>
+                        <div class="feature"> Instant Delivery</div>
+                    </div>
+                    <button class="buy-btn" onclick="openPurchaseModal('account', 'Silver', 9.99, event, '27_prems_lockin_new.png')">
+                        Buy Now
+                    </button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Purchase Modal -->
+    <div class="modal-overlay" id="purchaseModal">
+        <div class="modal">
+            <div class="modal-header">
+                <h3 class="modal-title">Complete Your Purchase</h3>
+                <button class="modal-close" onclick="closePurchaseModal(event)">×</button>
+            </div>
+            
+            <div class="modal-content">
+                <div class="modal-image-container">
+                    <img id="modalImage" src="" alt="Account Image" class="modal-account-image">
+                </div>
+                
+                <div class="purchase-details">
+                    <h4 class="details-title">Account Details</h4>
+                    <div class="summary-grid">
+                        <div class="summary-item">
+                            <span class="summary-label">Region:</span>
+                            <span class="summary-value" id="modalProduct">-</span>
+                        </div>
+                        <div class="summary-item">
+                            <span class="summary-label">Rank:</span>
+                            <span class="summary-value" id="modalType">-</span>
+                        </div>
+                        <div class="summary-item">
+                            <span class="summary-label">Price:</span>
+                            <span class="summary-value" id="modalPrice">-</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="purchase-options">
+                    <h4 class="options-title">Choose Contact Method</h4>
+                    <div class="contact-buttons">
+                        <button class="contact-btn whatsapp-btn" onclick="contactWhatsApp(event)">
+                            <svg class="contact-icon" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.149-.67.149-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414-.074-.123-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+                            </svg>
+                            <span>Contact via WhatsApp</span>
+                        </button>
+                        <button class="contact-btn discord-btn" onclick="contactDiscord(event)">
+                            <svg class="contact-icon" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.211.375-.444.864-.608 1.25-1.844-.276-3.68-.276-5.487 0a13.68 13.68 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 2.28 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/>
+                            </svg>
+                            <span>Contact via Discord</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="shop.html">Shop</a></li>
+                    <li><a href="accounts.html">Browse Accounts</a></li>
+                    <li><a href="vp.html">Valorant Points</a></li>
+                    <li><a href="services.html">Services</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Policies</h3>
+                <ul>
+                    <li><a href="#privacy">Privacy Policy</a></li>
+                    <li><a href="#terms">Terms of Service</a></li>
+                    <li><a href="#refund">Refund Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <ul>
+                    <li>WhatsApp: +1234567890</li>
+                    <li>Discord: ValorantHomeTown#1234</li>
+                    <li>Email: support@valoranthometown.com</li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <div class="footer-logo">
+                    <img src="logo.jpg" alt="Valorant HomeTown">
+                    <p>© 2025 Valorant HomeTown. All Rights Reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="accounts.js"></script>
+</body>
+</html>

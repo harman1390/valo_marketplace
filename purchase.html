@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valorant HomeTown - Purchase Account</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Header -->
+    <header class="site-header">
+        <div class="header-container">
+            <div class="header-left">
+                <div class="logo" onclick="goToHome()">
+                    <img src="logo.jpg" alt="Valorant HomeTown" class="logo-image">
+                    <span class="logo-text">Valorant HomeTown</span>
+                </div>
+            </div>
+            
+            <nav class="main-nav">
+                <a href="shop.html" class="nav-link">Shop</a>
+                <a href="vp.html" class="nav-link">Valorant Points</a>
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="faq.html" class="nav-link">FAQ</a>
+            </nav>
+            
+            <div class="header-right">
+                <button class="btn-primary" onclick="navigateToShop()">Browse Accounts</button>
+                <button class="btn-secondary" onclick="showSellModal()">Sell Account</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="purchase-container">
+        <div class="purchase-header">
+            <h1 class="purchase-title">Complete Your Purchase</h1>
+            <p class="purchase-subtitle">Secure checkout for your Valorant account</p>
+        </div>
+
+        <div class="purchase-grid">
+            <!-- Account Details Section -->
+            <div class="account-details-section">
+                <div class="product-header">
+                    <div class="product-title-section">
+                        <h1 id="accountTitle">Radiant Account</h1>
+                        <div class="product-meta">
+                            <span class="product-id">Account ID: #VHT151</span>
+                            <span class="product-status">In Stock</span>
+                            <span class="product-rating">4.9/5 (127 reviews)</span>
+                        </div>
+                    </div>
+                    <div class="product-price-section">
+                        <div class="price-info">
+                            <span class="current-price" id="accountPrice">₹2,79,999</span>
+                            <span class="original-price">₹3,99,999</span>
+                            <span class="discount-badge">-26%</span>
+                        </div>
+                        <div class="trust-badges">
+                            <span class="trust-badge">Verified Seller</span>
+                            <span class="trust-badge">Instant Delivery</span>
+                            <span class="trust-badge">Lifetime Warranty</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-gallery">
+                    <div class="main-image">
+                        <img id="accountImage" src="4_prems_sharma_VHT151.png" alt="Account Preview">
+                        <div class="image-overlay">
+                            <div class="rank-badge-large" id="accountRank">RADIANT</div>
+                        </div>
+                    </div>
+                    <div class="image-thumbnails">
+                        <div class="thumbnail active">
+                            <img src="4_prems_sharma_VHT151.png" alt="Account Image 1">
+                        </div>
+                        <div class="thumbnail">
+                            <img src="4_prems_sharma_VHT151.png" alt="Account Image 2">
+                        </div>
+                        <div class="thumbnail">
+                            <img src="4_prems_sharma_VHT151.png" alt="Account Image 3">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-specifications">
+                    <h3>Account Specifications</h3>
+                    <div class="spec-grid">
+                        <div class="spec-item">
+                            <div class="spec-label">Rank</div>
+                            <div class="spec-value" id="accountRankSpec">RADIANT</div>
+                        </div>
+                        <div class="spec-item">
+                            <div class="spec-label">Region</div>
+                            <div class="spec-value">EU West</div>
+                        </div>
+                        <div class="spec-item">
+                            <div class="spec-label">Level</div>
+                            <div class="spec-value">Level 150+</div>
+                        </div>
+                        <div class="spec-item">
+                            <div class="spec-label">Act Rank</div>
+                            <div class="spec-value">Act 2: Greater</div>
+                        </div>
+                        <div class="spec-item">
+                            <div class="spec-label">Skins</div>
+                            <div class="spec-value">80+ Premium</div>
+                        </div>
+                        <div class="spec-item">
+                            <div class="spec-label">Agents</div>
+                            <div class="spec-value">All Unlocked</div>
+                        </div>
+                        <div class="spec-item">
+                            <div class="spec-label">Battle Pass</div>
+                            <div class="spec-value">Max Tier</div>
+                        </div>
+                        <div class="spec-item">
+                            <div class="spec-label">VP Points</div>
+                            <div class="spec-value">10,000+</div>
+                        </div>
+                    </div>
+                </div>
+
+                            </div>
+
+            <!-- Seller Information & Reviews Section -->
+            <div class="seller-reviews-section">
+                <h2 class="section-title">Seller Information & Reviews</h2>
+                
+                <!-- Seller Profile -->
+                <div class="seller-profile-card">
+                    <div class="seller-header">
+                        <div class="seller-avatar-large">
+                            <img src="logo.jpg" alt="Valorant HomeTown">
+                            <div class="seller-badge-verified">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/>
+                                </svg>
+                                Verified
+                            </div>
+                        </div>
+                        <div class="seller-info">
+                            <h3>Valorant HomeTown</h3>
+                            <div class="seller-rating">
+                                <div class="stars">4.9</div>
+                                <div class="rating-bars">
+                                    <div class="rating-bar">
+                                        <span>5 stars</span>
+                                        <div class="bar-container">
+                                            <div class="bar-fill" style="width: 85%"></div>
+                                        </div>
+                                    </div>
+                                    <div class="rating-bar">
+                                        <span>4 stars</span>
+                                        <div class="bar-container">
+                                            <div class="bar-fill" style="width: 10%"></div>
+                                        </div>
+                                    </div>
+                                    <div class="rating-bar">
+                                        <span>3 stars</span>
+                                        <div class="bar-container">
+                                            <div class="bar-fill" style="width: 3%"></div>
+                                        </div>
+                                    </div>
+                                    <div class="rating-bar">
+                                        <span>2 stars</span>
+                                        <div class="bar-container">
+                                            <div class="bar-fill" style="width: 1%"></div>
+                                        </div>
+                                    </div>
+                                    <div class="rating-bar">
+                                        <span>1 star</span>
+                                        <div class="bar-container">
+                                            <div class="bar-fill" style="width: 1%"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="seller-stats">
+                                <div class="stat-item">
+                                    <span class="stat-number">1,247</span>
+                                    <span class="stat-label">Total Sales</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-number">98%</span>
+                                    <span class="stat-label">Positive</span>
+                                </div>
+                                <div class="stat-item">
+                                    <span class="stat-number">24h</span>
+                                    <span class="stat-label">Avg Response</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="seller-actions">
+                            <button class="btn-contact-seller-large">Contact Seller</button>
+                            <button class="btn-view-profile">View Profile</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Account Gallery -->
+                <div class="account-gallery-section">
+                    <h3>Account Gallery</h3>
+                    <div class="gallery-grid">
+                        <div class="gallery-item active">
+                            <img src="9_prems_sharma.png" alt="Account Screenshot 1">
+                            <div class="gallery-overlay">
+                                <span>Main Account View</span>
+                            </div>
+                        </div>
+                        <div class="gallery-item">
+                            <img src="9_prems_sharma.png" alt="Account Screenshot 2">
+                            <div class="gallery-overlay">
+                                <span>Skins Collection</span>
+                            </div>
+                        </div>
+                        <div class="gallery-item">
+                            <img src="9_prems_sharma.png" alt="Account Screenshot 3">
+                            <div class="gallery-overlay">
+                                <span>Rank Progress</span>
+                            </div>
+                        </div>
+                        <div class="gallery-item">
+                            <img src="9_prems_sharma.png" alt="Account Screenshot 4">
+                            <div class="gallery-overlay">
+                                <span>Agent Unlocks</span>
+                            </div>
+                        </div>
+                        <div class="gallery-item">
+                            <img src="9_prems_sharma.png" alt="Account Screenshot 5">
+                            <div class="gallery-overlay">
+                                <span>Battle Pass</span>
+                            </div>
+                        </div>
+                        <div class="gallery-item">
+                            <img src="9_prems_sharma.png" alt="Account Screenshot 6">
+                            <div class="gallery-overlay">
+                                <span>VP Balance</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Customer Reviews -->
+                <div class="customer-reviews-section">
+                    <h3>Customer Reviews (127)</h3>
+                    <div class="reviews-list">
+                        <div class="review-item">
+                            <div class="review-header">
+                                <div class="reviewer-info">
+                                    <div class="reviewer-avatar">JD</div>
+                                    <div class="reviewer-details">
+                                        <h4>John Doe</h4>
+                                        <div class="review-date">2 days ago</div>
+                                    </div>
+                                </div>
+                                <div class="review-rating">5.0</div>
+                            </div>
+                            <div class="review-content">
+                                <p>Amazing account! Exactly as described, instant delivery, and great customer support. The seller was very helpful throughout the process.</p>
+                            </div>
+                            <div class="review-meta">
+                                <span class="review-verified">Verified Purchase</span>
+                                <span class="review-account">Immortal Account</span>
+                            </div>
+                        </div>
+                        
+                        <div class="review-item">
+                            <div class="review-header">
+                                <div class="reviewer-info">
+                                    <div class="reviewer-avatar">SM</div>
+                                    <div class="reviewer-details">
+                                        <h4>Sarah Miller</h4>
+                                        <div class="review-date">1 week ago</div>
+                                    </div>
+                                </div>
+                                <div class="review-rating">4.8</div>
+                            </div>
+                            <div class="review-content">
+                                <p>Great experience! Account came with all promised skins and features. Delivery was super fast. Would definitely buy again.</p>
+                            </div>
+                            <div class="review-meta">
+                                <span class="review-verified">Verified Purchase</span>
+                                <span class="review-account">Radiant Account</span>
+                            </div>
+                        </div>
+                        
+                        <div class="review-item">
+                            <div class="review-header">
+                                <div class="reviewer-info">
+                                    <div class="reviewer-avatar">MC</div>
+                                    <div class="reviewer-details">
+                                        <h4>Mike Chen</h4>
+                                        <div class="review-date">2 weeks ago</div>
+                                    </div>
+                                </div>
+                                <div class="review-rating">5.0</div>
+                            </div>
+                            <div class="review-content">
+                                <p>Professional seller, excellent communication. Account was exactly as advertised. No issues whatsoever!</p>
+                            </div>
+                            <div class="review-meta">
+                                <span class="review-verified">Verified Purchase</span>
+                                <span class="review-account">Diamond Account</span>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="btn-load-more-reviews">Load More Reviews</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Related Accounts & Security Section -->
+        <div class="related-security-section">
+            <div class="section-header">
+                <h2 class="section-title">You May Also Like These Accounts</h2>
+                <div class="security-badges-inline">
+                    <div class="badge-item">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" style="color: #00d4ff;">
+                            <path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/>
+                        </svg>
+                        <span>Secure Payment</span>
+                    </div>
+                    <div class="badge-item">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" style="color: #00d4ff;">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                        </svg>
+                        <span>Verified Seller</span>
+                    </div>
+                    <div class="badge-item">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" style="color: #00d4ff;">
+                            <path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81 1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9c-1.66 0-3 1.34-3 3s1.34 3 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.16c-.05.21-.08.43-.08.65 0 1.61 1.31 2.92 2.92 2.92 1.61 0 2.92-1.31 2.92-2.92s-1.31-2.92-2.92-2.92z"/>
+                        </svg>
+                        <span>Instant Delivery</span>
+                    </div>
+                    <div class="badge-item">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" style="color: #00d4ff;">
+                            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                        </svg>
+                        <span>24/7 Support</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="related-accounts-grid">
+                <div class="related-account-card">
+                    <div class="related-account-image">
+                        <img src="4_prems_sharma_VHT151.png" alt="Radiant Account">
+                        <div class="rank-badge radiant">RADIANT</div>
+                    </div>
+                    <div class="related-account-info">
+                        <h4>Radiant Account</h4>
+                        <div class="related-account-price">₹2,79,999</div>
+                        <div class="related-account-features">
+                            <span>100+ Skins</span>
+                            <span>All Agents</span>
+                            <span>Instant Delivery</span>
+                        </div>
+                        <button class="btn-view-account" onclick="goToPurchase('account', 'Radiant Account', 'RADIANT', '₹2,79,999', '4_prems_sharma_VHT151.png')">View Details</button>
+                    </div>
+                </div>
+                
+                <div class="related-account-card">
+                    <div class="related-account-image">
+                        <img src="102_prems_new_acc_VHT20.png" alt="Diamond Account">
+                        <div class="rank-badge diamond">DIAMOND</div>
+                    </div>
+                    <div class="related-account-info">
+                        <h4>Diamond Account</h4>
+                        <div class="related-account-price">₹69,999</div>
+                        <div class="related-account-features">
+                            <span>60+ Skins</span>
+                            <span>All Agents</span>
+                            <span>Instant Delivery</span>
+                        </div>
+                        <button class="btn-view-account" onclick="goToPurchase('account', 'Diamond Account', 'DIAMOND', '₹69,999', '102_prems_new_acc_VHT20.png')">View Details</button>
+                    </div>
+                </div>
+                
+                <div class="related-account-card">
+                    <div class="related-account-image">
+                        <img src="27_prems_lockin_new.png" alt="Platinum Account">
+                        <div class="rank-badge platinum">PLATINUM</div>
+                    </div>
+                    <div class="related-account-info">
+                        <h4>Platinum Account</h4>
+                        <div class="related-account-price">₹41,999</div>
+                        <div class="related-account-features">
+                            <span>40+ Skins</span>
+                            <span>All Agents</span>
+                            <span>Instant Delivery</span>
+                        </div>
+                        <button class="btn-view-account" onclick="goToPurchase('account', 'Platinum Account', 'PLATINUM', '₹41,999', '27_prems_lockin_new.png')">View Details</button>
+                    </div>
+                </div>
+                
+                <div class="related-account-card">
+                    <div class="related-account-image">
+                        <img src="62_prems_new_skins.png" alt="Gold Account">
+                        <div class="rank-badge gold">GOLD</div>
+                    </div>
+                    <div class="related-account-info">
+                        <h4>Gold Account</h4>
+                        <div class="related-account-price">₹20,999</div>
+                        <div class="related-account-features">
+                            <span>20+ Skins</span>
+                            <span>All Agents</span>
+                            <span>Instant Delivery</span>
+                        </div>
+                        <button class="btn-view-account" onclick="goToPurchase('account', 'Gold Account', 'GOLD', '₹20,999', '62_prems_new_skins.png')">View Details</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        
+            </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="shop.html">Shop</a></li>
+                    <li><a href="vp.html">Valorant Points</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Policies</h3>
+                <ul>
+                    <li><a href="#privacy">Privacy Policy</a></li>
+                    <li><a href="#terms">Terms of Service</a></li>
+                    <li><a href="#refund">Refund Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <ul>
+                    <li>WhatsApp: +1234567890</li>
+                    <li>Discord: ValorantHomeTown#1234</li>
+                    <li>Email: support@valoranthometown.com</li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <div class="footer-logo">
+                    <img src="logo.jpg" alt="Valorant HomeTown">
+                    <p>© 2025 Valorant HomeTown. All Rights Reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Navigation functions
+        function goToHome() {
+            window.location.href = 'index.html';
+        }
+
+        function navigateToShop() {
+            window.location.href = 'shop.html';
+        }
+
+        function showSellModal() {
+            alert('Sell account feature coming soon! Please contact our support team for assistance.');
+        }
+
+        function showTerms() {
+            alert('Terms of Service - This will open the terms page in a modal or new page.');
+        }
+
+        function showPrivacy() {
+            alert('Privacy Policy - This will open the privacy policy page in a modal or new page.');
+        }
+
+        // Get URL parameters
+        function getUrlParameter(name) {
+            name = name.replace(/[\[]/, '\\[').replace(/[\]]/, '\\]');
+            var regex = new RegExp('[\\?&]' + name + '=([^&#]*)');
+            var results = regex.exec(location.search);
+            return results === null ? '' : decodeURIComponent(results[1].replace(/\+/g, ' '));
+        }
+
+        // Load account data from URL parameters
+        function loadAccountData() {
+            const accountType = getUrlParameter('type') || 'account';
+            const accountName = getUrlParameter('name') || 'Radiant Account';
+            const accountRank = getUrlParameter('rank') || 'RADIANT';
+            const accountPrice = getUrlParameter('price') || '₹2,79,999';
+            const accountImage = getUrlParameter('image') || '4_prems_sharma_VHT151.png';
+
+            // Update main account details
+            const titleElement = document.getElementById('accountTitle');
+            const rankElement = document.getElementById('accountRank');
+            const priceElement = document.getElementById('accountPrice');
+            const imageElement = document.getElementById('accountImage');
+
+            if (titleElement) titleElement.textContent = accountName;
+            if (rankElement) {
+                rankElement.textContent = accountRank;
+                // Update rank badge class for styling
+                rankElement.className = 'rank-badge-large ' + accountRank.toLowerCase();
+            }
+            if (priceElement) priceElement.textContent = accountPrice;
+            if (imageElement) {
+                imageElement.src = accountImage;
+                imageElement.alt = accountName;
+            }
+
+            // Update page title
+            document.title = `${accountName} - Purchase | Valorant HomeTown`;
+
+            // Update product meta information
+            const productId = document.querySelector('.product-id');
+            if (productId) {
+                const imageId = accountImage.replace('.png', '').split('/').pop() || 'VHT151';
+                productId.textContent = `Account ID: #${imageId}`;
+            }
+
+            console.log('Loaded account data:', { accountName, accountRank, accountPrice, accountImage });
+        }
+
+        
+        // Proceed to purchase function
+        function proceedToPurchase() {
+            // Get current account data
+            const urlParams = new URLSearchParams(window.location.search);
+            const type = urlParams.get('type') || 'account';
+            const name = urlParams.get('name') || 'Radiant Account';
+            const rank = urlParams.get('rank') || 'RADIANT';
+            const price = urlParams.get('price') || '₹2,79,999';
+            const image = urlParams.get('image') || '4_prems_sharma_VHT151.png';
+            
+            // For now, show an alert - in real implementation, this would go to checkout
+            alert(`Proceeding to purchase ${name} for ${price}. This would integrate with a payment gateway like Stripe, PayPal, etc.`);
+            
+            // Alternatively, navigate to a checkout page
+            // window.location.href = `checkout.html?type=${type}&name=${name}&rank=${rank}&price=${price}&image=${image}`;
+        }
+
+        // Load account data when page loads
+        document.addEventListener('DOMContentLoaded', function() {
+            loadAccountData();
+        });
+    </script>
+</body>
+</html>
